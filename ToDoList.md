@@ -8,6 +8,16 @@
 ## Profile
 - Badges
 - Bio
+- Balance
 ## Number Guessing
 - Points display on profile
 - Leaderboards system
+- Rewards
+## Economy
+- MongoDB
+- Daily command
+
+## Changelog
+- Wiki
+-Command
+-Readme
