@@ -19,5 +19,5 @@
 
 ## Changelog
 - Wiki
--Command
--Readme
+- Command
+- Readme
