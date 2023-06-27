@@ -5,3 +5,9 @@
 - Play/Pause/Resume functions
 - Play from local files
 - Use Soundboard
+## Profile
+- Badges
+- Bio
+## Number Guessing
+- Points display on profile
+- Leaderboards system
