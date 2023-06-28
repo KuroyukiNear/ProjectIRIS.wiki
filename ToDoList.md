@@ -17,11 +17,9 @@
 - [x] Wiki
 - [ ] Command
 - [ ] Readme
-## RNG Random Number Game
-- [ ] System
-- [ ] Points display on profile
-- [ ] Leaderboards system
-- [ ] Rewards
+## Games
+- [ ] RNG
+- [ ] Rock Paper Scissors
 ## JSON Config
 - [ ] Tokens
 - [ ] user ID
