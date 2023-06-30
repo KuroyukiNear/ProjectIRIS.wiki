@@ -4,7 +4,6 @@
 - [ ] Play music from YouTube
 - [ ] Play/Pause/Resume functions
 - [ ] Play from local files
-- [ ] Use Soundboard
 ## Profile
 - [x] Profile embed
 - [ ] Badges list
@@ -16,10 +15,10 @@
 ## Changelog
 - [x] Wiki
 - [ ] Command
-- [ ] Readme
+- [x] Readme
 ## Games
 - [ ] RNG
 - [ ] Rock Paper Scissors
-## JSON Config
-- [ ] Tokens
-- [ ] user ID
+## Others
+- [ ] JSON Config
+- [ ] Soundboard
