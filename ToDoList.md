@@ -1,6 +1,6 @@
 # V2.1.0
 ## Music Commands
-- [ ] Join/Leave voice channels
+- [x] Join/Leave voice channels
 - [ ] Play music from YouTube
 - [ ] Play/Pause/Resume functions
 - [ ] Play from local files
@@ -20,5 +20,7 @@
 - [ ] RNG
 - [ ] Rock Paper Scissors
 ## Others
-- [ ] JSON Config
+- [ ] Config File
 - [ ] Soundboard
+- [ ] VC Join/Leave Log
+- [ ] requirements.txt
