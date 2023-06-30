@@ -15,7 +15,7 @@
 ## Changelog
 - [x] Wiki
 - [ ] Command
-- [x] Readme
+- [x] Markdown
 ## Games
 - [ ] RNG
 - [ ] Rock Paper Scissors
