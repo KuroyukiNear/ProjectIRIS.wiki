@@ -7,12 +7,12 @@ Earliest version of Iris ever created.
 No other records are left.
 
 ## [2.0.0] - 2023-06-24
+
 ### Updates
 - Iris responses to user whenever mentioned. Manually edited for custom response.
 - Iris logs deleted and edited messages.
 - `hello` command to say hello to Iris.
 - `choose` command to let Iris decide something for you.
 - `ping` command to check Iris' latency.
-### Changes & Fixes
 - [CONSOLE] `say` command to make Iris talk.
 - [SPECIAL] `傻逼偵測器` command.
