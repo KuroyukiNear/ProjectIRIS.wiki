@@ -15,6 +15,6 @@ No other records are left.
 - Hello command to say hello to Iris.
 - Choose command to let Iris decide something for you.
 - Ping command to check Iris' latency.
-### Specific Server Commands
+### Server Specific Commands
 - [CONSOLE] Say command to make Iris talk.
 - 傻逼偵測器
