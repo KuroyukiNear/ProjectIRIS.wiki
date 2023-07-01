@@ -22,5 +22,5 @@
 ## Others
 - [ ] Config File
 - [ ] Soundboard
-- [ ] VC Join/Leave Log
+- [x] VC Join/Leave Log
 - [ ] requirements.txt
